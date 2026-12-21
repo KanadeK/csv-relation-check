@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Exact-string CSV relationship validation using temporary disk-backed joins"
 readme = "README.md"
 requires-python = ">=3.10"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 authors = [{name = "KanadeK"}]
 dependencies = []
 keywords = ["cli", "offline", "validation"]
